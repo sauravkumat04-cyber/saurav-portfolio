@@ -1,0 +1,236 @@
+/* =====================================================================
+   MINI-PROJECT 01 STYLESHEET: Bilingual Study Notes Showcase
+   Light, readable editorial palette for comfortable long reading.
+   ===================================================================== */
+
+:root {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --text: #1e293b;
+  --muted: #475569;
+  --blue: #1d4ed8;
+  --blue-soft: #eff6ff;
+  --amber: #b45309;
+  --amber-soft: #fffbeb;
+  --border: #dbe3ef;
+  --radius: 12px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+.container {
+  width: 92%;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+/* Sticky top return bar */
+.topbar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+}
+
+.topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.back-link {
+  color: var(--blue);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.chip {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--blue);
+  background: var(--blue-soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+/* Hero Banner */
+.hero {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #ffffff;
+  padding: 56px 0;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.hero h1 {
+  font-size: clamp(1.9rem, 4vw, 2.7rem);
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.hero-sub {
+  max-width: 640px;
+  font-size: 1.02rem;
+  opacity: 0.94;
+}
+
+.main-content {
+  padding: 40px 0 60px;
+}
+
+.block {
+  margin-bottom: 38px;
+}
+
+.block h2 {
+  font-size: 1.35rem;
+  margin-bottom: 16px;
+  color: #0f172a;
+}
+
+.muted {
+  color: var(--muted);
+  margin-bottom: 12px;
+  font-size: 0.94rem;
+}
+
+/* Side-by-side bilingual cards */
+.bilingual-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.note-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--blue);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.note-card.hindi {
+  border-top-color: var(--amber);
+}
+
+.lang-tag {
+  display: inline-block;
+  background: var(--blue-soft);
+  color: var(--blue);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.hindi-tag {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.note-card h3 {
+  margin-bottom: 8px;
+  font-size: 1.15rem;
+}
+
+/* Responsive table wrapper (prevents horizontal page overflow on phones) */
+.table-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 580px;
+}
+
+th, td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.94rem;
+}
+
+thead th {
+  background: #eff6ff;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Pure CSS interactive checklist */
+.checklist-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 0.96rem;
+}
+
+.check-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--blue);
+}
+
+.check-item input:checked + span {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+.footer {
+  text-align: center;
+  padding: 24px 0;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 0.9rem;
+}
+
+/* Mobile breakpoint */
+@media (max-width: 720px) {
+  .bilingual-grid {
+    grid-template-columns: 1fr;
+  }
+}

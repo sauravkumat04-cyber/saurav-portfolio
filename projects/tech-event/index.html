@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+  MINI-PROJECT 02: TechNova 2026 — College Tech Event Landing Page
+  PURPOSE:         Responsive event showcase with schedule & signup form
+  =====================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechNova 2026 | College Tech Event Landing Page</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <div class="container nav">
+      <a href="../../index.html#projects" class="back-link">&larr; Portfolio</a>
+      <div class="logo">Tech<span>Nova</span> '26</div>
+      <a href="#register" class="btn-nav">Register</a>
+    </div>
+  </header>
+
+  <!-- Bold Event Hero Banner -->
+  <section class="hero">
+    <div class="container hero-box">
+      <span class="pill">Annual Campus Summit &middot; Jaipur</span>
+      <h1>Code. Design. Ship Your First Web App.</h1>
+      <p>
+        A two-day hands-on workshop and mini-hackathon for students passionate about
+        HTML, CSS, Python, and practical software engineering.
+      </p>
+      <div class="hero-meta">
+        <span><strong>Date:</strong> 18–19 February 2027</span>
+        <span><strong>Venue:</strong> Main Auditorium, PIET</span>
+        <span><strong>Entry:</strong> Free for Students</span>
+      </div>
+      <a href="#register" class="btn-primary">Reserve Your Seat &rarr;</a>
+    </div>
+  </section>
+
+  <!-- Key Highlights Strip -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat"><strong>400+</strong><span>Student Attendees</span></div>
+      <div class="stat"><strong>6</strong><span>Hands-On Labs</span></div>
+      <div class="stat"><strong>2</strong><span>Full Days</span></div>
+      <div class="stat"><strong>3</strong><span>Live Tracks</span></div>
+    </div>
+  </section>
+
+  <!-- Event Schedule Timeline -->
+  <section class="section">
+    <div class="container">
+      <h2>Event Schedule</h2>
+      <div class="timeline">
+        <article class="slot">
+          <span class="time">Day 1 &middot; 10:00 AM</span>
+          <div>
+            <h3>Opening Keynote: Building for the Modern Web</h3>
+            <p>Why strong HTML/CSS fundamentals still matter in an AI-assisted engineering world.</p>
+          </div>
+        </article>
+        <article class="slot">
+          <span class="time">Day 1 &middot; 01:30 PM</span>
+          <div>
+            <h3>Workshop: Responsive Layouts with Flexbox &amp; Grid</h3>
+            <p>Guided live coding session where every student builds a mobile-ready landing page.</p>
+          </div>
+        </article>
+        <article class="slot">
+          <span class="time">Day 2 &middot; 10:30 AM</span>
+          <div>
+            <h3>Git, GitHub &amp; Hosting on GitHub Pages</h3>
+            <p>Learn commits, branches, pull requests, and publish your first live URL in 30 minutes.</p>
+          </div>
+        </article>
+        <article class="slot">
+          <span class="time">Day 2 &middot; 03:00 PM</span>
+          <div>
+            <h3>Project Showcase &amp; Certificates</h3>
+            <p>Present your finished web page to faculty mentors and peers.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration Form Section -->
+  <section id="register" class="section section-alt">
+    <div class="container register-grid">
+      <div>
+        <h2>Ready to Join?</h2>
+        <p class="muted">
+          This demo form showcases clean HTML5 validation, accessible labels, and responsive spacing.
+          (Static demo — no data is submitted to any server.)
+        </p>
+      </div>
+
+      <form class="form-card" action="#register" method="get">
+        <label for="full-name">Full Name</label>
+        <input id="full-name" type="text" placeholder="Enter your full name" required>
+
+        <label for="student-email">College Email</label>
+        <input id="student-email" type="email" placeholder="you@college.edu" required>
+
+        <label for="track">Preferred Track</label>
+        <select id="track">
+          <option>Web Fundamentals (HTML &amp; CSS)</option>
+          <option>Python Problem Solving</option>
+          <option>Git &amp; GitHub Deployment</option>
+        </select>
+
+        <button type="submit" class="btn-primary full">Complete Demo Registration</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Mini-Project 02 (Demo Event) &middot; Designed by <strong>Saurav Kumar</strong> using pure HTML5 &amp; CSS3.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

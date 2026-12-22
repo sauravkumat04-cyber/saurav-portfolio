@@ -1,0 +1,279 @@
+/* =====================================================================
+   MINI-PROJECT 02 STYLESHEET: TechNova 2026 Event Landing Page
+   Bold indigo-violet + cyan palette tailored for a campus tech summit.
+   ===================================================================== */
+
+:root {
+  --bg: #0f1021;
+  --surface: #171933;
+  --border: #2c2f5c;
+  --primary: #22d3ee;
+  --secondary: #818cf8;
+  --text: #f8fafc;
+  --muted: #a5b4fc;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: 92%;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  background: rgba(15, 16, 33, 0.92);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.back-link {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.back-link:hover {
+  color: var(--primary);
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+.btn-nav {
+  background: var(--secondary);
+  color: #0f1021;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 0.88rem;
+}
+
+/* Hero */
+.hero {
+  background: radial-gradient(circle at top right, rgba(129, 140, 248, 0.25), transparent 50%),
+              radial-gradient(circle at bottom left, rgba(34, 211, 238, 0.18), transparent 45%);
+  padding: 78px 0 70px;
+}
+
+.hero-box {
+  max-width: 740px;
+}
+
+.pill {
+  display: inline-block;
+  background: rgba(34, 211, 238, 0.15);
+  color: var(--primary);
+  border: 1px solid rgba(34, 211, 238, 0.35);
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: clamp(2.1rem, 5vw, 3.3rem);
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  color: #cbd5e1;
+  font-size: 1.08rem;
+  margin-bottom: 22px;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-bottom: 28px;
+  font-size: 0.94rem;
+  color: var(--muted);
+}
+
+.hero-meta strong {
+  color: var(--text);
+}
+
+.btn-primary {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: #0b0d1f;
+  font-weight: 800;
+  padding: 13px 26px;
+  border: none;
+  border-radius: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.btn-primary.full {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Stats strip */
+.stats {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 28px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font-size: 1.8rem;
+  color: var(--primary);
+}
+
+.stat span {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+/* Sections & Timeline */
+.section {
+  padding: 64px 0;
+}
+
+.section-alt {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 24px;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.slot {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: 12px;
+  padding: 20px 24px;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.time {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.slot h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.slot p,
+.muted {
+  color: #cbd5e1;
+  font-size: 0.94rem;
+}
+
+/* Registration Form */
+.register-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.form-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-card label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.form-card input,
+.form-card select {
+  padding: 11px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 22px 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+@media (max-width: 760px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .slot,
+  .register-grid {
+    grid-template-columns: 1fr;
+  }
+}

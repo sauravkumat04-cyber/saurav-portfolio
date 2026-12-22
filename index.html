@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+  PROJECT:   Personal Portfolio Website — Saurav Kumar
+  TECH:      Pure HTML5 & CSS3 (No JavaScript, No Frameworks)
+  PURPOSE:   Recruiter-ready portfolio + College SDLC Presentation
+  TIP:       Search for "EDIT HERE" to quickly replace placeholders!
+  =====================================================================
+-->
+<html lang="en">
+<head>
+  <!-- Sets character encoding so all symbols and letters display properly -->
+  <meta charset="UTF-8">
+
+  <!-- Makes the website scale properly on phones, tablets, and desktops -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Short description shown in browser previews and search engines -->
+  <meta name="description" content="Portfolio of Saurav Kumar — B.Tech Final Year Student at Poornima Institute of Engineering and Technology and Aspiring Web Developer.">
+
+  <!-- Text shown on the browser tab -->
+  <title>Saurav Kumar | Aspiring Web Developer</title>
+
+  <!-- Connects our external CSS stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body id="top">
+
+  <!-- =================================================================
+       1. HEADER & NAVIGATION BAR (Sticky at the top, pure HTML/CSS)
+       ================================================================= -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <!-- Brand logo / name linking back to the top -->
+      <a href="#top" class="brand">Saurav<span>.dev</span></a>
+
+      <!-- Simple wrapping nav links: easy to read and responsive without JS -->
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main semantic content container -->
+  <main>
+
+    <!-- ===============================================================
+         2. HERO SECTION (First impression: Name, role, CTA, avatar)
+         =============================================================== -->
+    <section class="hero section fade-up">
+      <div class="container hero-grid">
+
+        <!-- Left column: intro text and action buttons -->
+        <div class="hero-content">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Saurav Kumar</h1>
+          <p class="hero-role">Aspiring Web Developer &middot; B.Tech Final Year</p>
+          <p class="hero-desc">
+            Final-year engineering student at <strong>Poornima Institute of Engineering and Technology</strong>.
+            I enjoy turning simple ideas into clean, responsive websites using core web fundamentals,
+            structured problem-solving, and thoughtful design.
+          </p>
+
+          <!-- Primary and secondary call-to-action buttons -->
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <!-- EDIT HERE: Replace ./assets/resume.pdf with your real resume file anytime -->
+            <a href="./assets/resume.pdf" class="btn btn-outline" download>Download Resume</a>
+          </div>
+        </div>
+
+        <!-- Right column: Styled initials avatar circle (swap with <img> later) -->
+        <div class="hero-visual">
+          <div class="avatar-ring">
+            <!--
+              EDIT HERE: To use your real photo, replace the <span> below with:
+              <img src="./assets/profile.jpg" alt="Saurav Kumar" class="avatar-img">
+            -->
+            <span class="avatar-initials" aria-label="Saurav Kumar initials">SK</span>
+          </div>
+          <p class="availability-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Internships &amp; Entry-Level Roles
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         3. ABOUT ME & EDUCATION SECTION
+         =============================================================== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Get to know me</p>
+          <h2>About &amp; Education</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- About Me Card -->
+          <article class="card">
+            <h3>Who I Am</h3>
+            <p>
+              I am a passionate B.Tech final-year student focused on building a strong foundation in
+              front-end development and core programming. I believe great websites start with clean,
+              readable code that works smoothly on every screen size.
+            </p>
+            <p>
+              Currently, I am sharpening my skills in responsive HTML &amp; CSS layouts, version control
+              with Git &amp; GitHub, and problem-solving in Python and C while preparing for internships
+              and full-time software opportunities.
+            </p>
+          </article>
+
+          <!-- Education Card -->
+          <article class="card education-card">
+            <h3>Education</h3>
+            <div class="timeline-item">
+              <span class="badge">Final Year</span>
+              <h4>Bachelor of Technology (B.Tech)</h4>
+              <p class="edu-place">Poornima Institute of Engineering and Technology (PIET)</p>
+              <!-- EDIT HERE: Update your branch, year, and CGPA if you want to display them -->
+              <p class="edu-meta">Computer Science / Engineering &middot; Expected Graduation: 2027</p>
+            </div>
+            <div class="timeline-item">
+              <span class="badge">Focus Areas</span>
+              <p class="edu-meta">
+                Web Development Fundamentals &middot; Programming Logic &middot;
+                SDLC Methodology &middot; Version Control
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         4. SKILLS & TOOLS SECTION (Pill badges grouped by category)
+         =============================================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">What I work with</p>
+          <h2>Skills &amp; Tools</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Group 1: Web & Core Languages -->
+          <article class="card">
+            <h3>Languages &amp; Web</h3>
+            <p class="card-subtitle">Core technologies I use to build pages and solve problems.</p>
+            <ul class="pill-list">
+              <li class="pill">HTML5</li>
+              <li class="pill">CSS3</li>
+              <li class="pill">Python</li>
+              <li class="pill">C</li>
+            </ul>
+          </article>
+
+          <!-- Group 2: Developer Tools -->
+          <article class="card">
+            <h3>Developer Tools</h3>
+            <p class="card-subtitle">Tools I rely on for coding, tracking changes, and hosting.</p>
+            <ul class="pill-list">
+              <li class="pill">Git</li>
+              <li class="pill">GitHub</li>
+              <li class="pill">VS Code</li>
+            </ul>
+          </article>
+
+          <!-- Group 3: Core Practices -->
+          <article class="card">
+            <h3>Core Practices</h3>
+            <p class="card-subtitle">Engineering habits I follow on every project.</p>
+            <ul class="pill-list">
+              <li class="pill">Responsive Design</li>
+              <li class="pill">Semantic HTML</li>
+              <li class="pill">SDLC Process</li>
+              <li class="pill">Clean Commenting</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         5. PROJECTS SECTION (3 Live Mini-Projects Built in HTML & CSS)
+         =============================================================== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Selected Work</p>
+          <h2>Projects</h2>
+          <p class="section-intro">
+            Every project below is a live, working pure HTML &amp; CSS site hosted inside this portfolio.
+            Click <strong>Live Demo</strong> to open it right away.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project Card 1 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <span class="project-tag">Education UI</span>
+            </div>
+            <h3>Bilingual Study Notes Showcase</h3>
+            <p>
+              A responsive dual-language (English &amp; Hindi) study notes web page designed for
+              easy exam revision with structured key terms, summary boxes, and clean typography.
+            </p>
+            <ul class="tech-tags">
+              <li>HTML5</li>
+              <li>CSS Grid</li>
+              <li>Responsive</li>
+            </ul>
+            <div class="project-links">
+              <a href="./projects/bilingual-notes/index.html" class="btn btn-primary btn-small">Live Demo &rarr;</a>
+              <!-- EDIT HERE: Replace with your direct GitHub repository link later -->
+              <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-small">Code</a>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <span class="project-tag">Landing Page</span>
+            </div>
+            <h3>TechNova Event Landing Page</h3>
+            <p>
+              A modern college tech-fest and workshop landing page featuring an event hero banner,
+              day-wise schedule timeline, speaker highlights, and a clean registration form.
+            </p>
+            <ul class="tech-tags">
+              <li>HTML5</li>
+              <li>Flexbox</li>
+              <li>Forms</li>
+            </ul>
+            <div class="project-links">
+              <a href="./projects/tech-event/index.html" class="btn btn-primary btn-small">Live Demo &rarr;</a>
+              <!-- EDIT HERE: Replace with your direct GitHub repository link later -->
+              <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-small">Code</a>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <span class="project-tag">Dashboard UI</span>
+            </div>
+            <h3>Student Expense &amp; Task Dashboard</h3>
+            <p>
+              A sleek student productivity UI with KPI summary cards, a CSS-only spending chart,
+              an expense log table, and interactive CSS checkbox tasks — all built with zero JS.
+            </p>
+            <ul class="tech-tags">
+              <li>HTML5</li>
+              <li>CSS Layout</li>
+              <li>Zero JS</li>
+            </ul>
+            <div class="project-links">
+              <a href="./projects/student-dashboard/index.html" class="btn btn-primary btn-small">Live Demo &rarr;</a>
+              <!-- EDIT HERE: Replace with your direct GitHub repository link later -->
+              <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-small">Code</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         6. CERTIFICATIONS & ACHIEVEMENTS (Editable Starter Items)
+         =============================================================== -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Milestones &amp; Learning</p>
+          <h2>Certifications &amp; Achievements</h2>
+          <p class="section-intro">
+            <!-- EDIT HERE: Replace these starter placeholders with your verified certificates -->
+            Starter placeholders ready to be updated with your official certificates and awards.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- EDIT HERE: Item 1 -->
+          <article class="card achievement-card">
+            <span class="badge">Certificate</span>
+            <h3>Responsive Web Design Fundamentals</h3>
+            <p class="ach-meta">Issuer / Platform &middot; Year (Update Here)</p>
+            <p>Completed hands-on modules covering semantic HTML5, CSS Flexbox, Grid, and mobile-first layouts.</p>
+          </article>
+
+          <!-- EDIT HERE: Item 2 -->
+          <article class="card achievement-card">
+            <span class="badge">Certificate</span>
+            <h3>Programming Basics in Python &amp; C</h3>
+            <p class="ach-meta">Issuer / Platform &middot; Year (Update Here)</p>
+            <p>Built core problem-solving skills in loops, functions, data structures, and clean debugging.</p>
+          </article>
+
+          <!-- EDIT HERE: Item 3 -->
+          <article class="card achievement-card">
+            <span class="badge">Achievement</span>
+            <h3>College Mini-Project &amp; Presentation</h3>
+            <p class="ach-meta">PIET &middot; 2026 (Update Here)</p>
+            <p>Designed, documented, and presented this pure HTML/CSS portfolio following the full SDLC model.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+         7. CONTACT SECTION (Clickable cards + mailto visual form)
+         =============================================================== -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Let's Connect</p>
+          <h2>Contact Me</h2>
+          <p class="section-intro">
+            Looking for an enthusiastic web development intern or junior developer? Feel free to reach out!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left column: Direct contact links -->
+          <div class="contact-links">
+            <!-- EDIT HERE: Update email address below -->
+            <a href="mailto:saurav.kumar@example.com" class="card contact-card">
+              <span class="contact-type">Email</span>
+              <strong>saurav.kumar@example.com</strong>
+              <span class="contact-hint">Click to open your email app &rarr;</span>
+            </a>
+
+            <!-- EDIT HERE: Update GitHub URL below -->
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="card contact-card">
+              <span class="contact-type">GitHub</span>
+              <strong>github.com/your-username</strong>
+              <span class="contact-hint">View my repositories &rarr;</span>
+            </a>
+
+            <!-- EDIT HERE: Update LinkedIn URL below -->
+            <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" class="card contact-card">
+              <span class="contact-type">LinkedIn</span>
+              <strong>linkedin.com/in/your-profile</strong>
+              <span class="contact-hint">Connect professionally &rarr;</span>
+            </a>
+          </div>
+
+          <!-- Right column: Simple pure-HTML mailto contact form -->
+          <!-- EDIT HERE: Replace saurav.kumar@example.com in action="" with your real email -->
+          <form class="card contact-form" action="mailto:saurav.kumar@example.com" method="post" enctype="text/plain">
+            <h3>Send a Quick Message</h3>
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="Name" placeholder="e.g., Priya Sharma" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="Email" placeholder="e.g., priya@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="Message" rows="4" placeholder="Hi Saurav, I saw your portfolio and..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-note">Uses your default email client — no backend or JavaScript needed.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =================================================================
+       8. FOOTER
+       ================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-wrapper">
+      <p>&copy; 2026 Saurav Kumar. Built with pure HTML5 &amp; CSS3.</p>
+      <a href="#top" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+  MINI-PROJECT 03: Student Expense & Task Dashboard UI (Zero JavaScript)
+  PURPOSE:         Clean productivity dashboard with CSS-only bar chart
+                   and interactive checkbox task list.
+  =====================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard UI | Project by Saurav Kumar</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">Study<span>Track</span></div>
+      <nav class="side-nav" aria-label="Dashboard Navigation">
+        <a href="#overview" class="active">Overview</a>
+        <a href="#budget">Budget Chart</a>
+        <a href="#expenses">Expenses</a>
+        <a href="#tasks">Study Tasks</a>
+      </nav>
+      <a href="../../index.html#projects" class="back-btn">&larr; Back to Portfolio</a>
+    </aside>
+
+    <!-- Main Dashboard Content -->
+    <main class="main">
+      <header id="overview" class="page-head">
+        <div>
+          <h1>Student Dashboard</h1>
+          <p>Sample monthly snapshot &middot; Built with pure HTML5 &amp; CSS3 (Zero JS)</p>
+        </div>
+        <span class="badge">Demo UI</span>
+      </header>
+
+      <!-- KPI Summary Cards -->
+      <section class="kpi-grid">
+        <article class="card kpi">
+          <span>Monthly Budget</span>
+          <strong>&#8377;8,000</strong>
+          <small class="up">100% allocated</small>
+        </article>
+        <article class="card kpi">
+          <span>Total Spent</span>
+          <strong>&#8377;5,450</strong>
+          <small>68% of budget used</small>
+        </article>
+        <article class="card kpi">
+          <span>Remaining</span>
+          <strong>&#8377;2,550</strong>
+          <small class="up">Safe cushion</small>
+        </article>
+        <article class="card kpi">
+          <span>Tasks Pending</span>
+          <strong>4</strong>
+          <small>This week</small>
+        </article>
+      </section>
+
+      <!-- Budget Bar Chart (Pure CSS!) + Interactive Tasks -->
+      <section class="two-col">
+        <article id="budget" class="card">
+          <h2>Budget Breakdown (CSS Chart)</h2>
+          <div class="bar-group">
+            <div class="bar-label"><span>Books &amp; Study Material</span><span>&#8377;1,600 (29%)</span></div>
+            <div class="bar-track"><div class="bar-fill fill-blue" style="--w: 72%;"></div></div>
+          </div>
+          <div class="bar-group">
+            <div class="bar-label"><span>Food &amp; Canteen</span><span>&#8377;2,100 (39%)</span></div>
+            <div class="bar-track"><div class="bar-fill fill-cyan" style="--w: 92%;"></div></div>
+          </div>
+          <div class="bar-group">
+            <div class="bar-label"><span>Transport</span><span>&#8377;1,050 (19%)</span></div>
+            <div class="bar-track"><div class="bar-fill fill-green" style="--w: 48%;"></div></div>
+          </div>
+          <div class="bar-group">
+            <div class="bar-label"><span>Internet &amp; Tools</span><span>&#8377;700 (13%)</span></div>
+            <div class="bar-track"><div class="bar-fill fill-amber" style="--w: 32%;"></div></div>
+          </div>
+        </article>
+
+        <article id="tasks" class="card">
+          <h2>Weekly Study Tasks</h2>
+          <p class="hint">Check off tasks directly — pure CSS strikethrough!</p>
+          <div class="task-list">
+            <label class="task"><input type="checkbox" checked><span>Finish responsive portfolio layout</span></label>
+            <label class="task"><input type="checkbox"><span>Practice 5 Python loop problems</span></label>
+            <label class="task"><input type="checkbox"><span>Review C pointers lecture notes</span></label>
+            <label class="task"><input type="checkbox"><span>Push code to GitHub Pages</span></label>
+            <label class="task"><input type="checkbox"><span>Rehearse 5-minute SDLC presentation</span></label>
+          </div>
+        </article>
+      </section>
+
+      <!-- Recent Expenses Table -->
+      <section id="expenses" class="card table-card">
+        <h2>Recent Expenses</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Category</th>
+                <th>Description</th>
+                <th>Amount</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>18 Dec</td>
+                <td><span class="tag blue">Books</span></td>
+                <td>Data Structures Workbook</td>
+                <td>&#8377;650</td>
+              </tr>
+              <tr>
+                <td>19 Dec</td>
+                <td><span class="tag cyan">Food</span></td>
+                <td>Hostel &amp; Campus Meals</td>
+                <td>&#8377;420</td>
+              </tr>
+              <tr>
+                <td>20 Dec</td>
+                <td><span class="tag green">Transport</span></td>
+                <td>Bus Pass Top-Up</td>
+                <td>&#8377;500</td>
+              </tr>
+              <tr>
+                <td>21 Dec</td>
+                <td><span class="tag amber">Tools</span></td>
+                <td>Mobile Data Recharge</td>
+                <td>&#8377;299</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+</body>
+</html>

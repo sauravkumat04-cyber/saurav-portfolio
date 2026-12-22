@@ -1,0 +1,312 @@
+/* =====================================================================
+   MINI-PROJECT 03 STYLESHEET: Student Expense & Task Dashboard UI
+   Modern dark-emerald SaaS dashboard built purely with CSS Grid & Flexbox.
+   ===================================================================== */
+
+:root {
+  --bg: #0c1220;
+  --sidebar: #111a2e;
+  --card: #162238;
+  --border: #243554;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --blue: #3b82f6;
+  --cyan: #22d3ee;
+  --green: #34d399;
+  --amber: #fbbf24;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+
+/* Main two-pane dashboard layout */
+.app-shell {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  background: var(--sidebar);
+  border-right: 1px solid var(--border);
+  padding: 24px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.brand {
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.brand span {
+  color: var(--green);
+}
+
+.side-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.side-nav a {
+  text-decoration: none;
+  color: var(--muted);
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.side-nav a:hover,
+.side-nav a.active {
+  background: rgba(52, 211, 153, 0.14);
+  color: var(--green);
+}
+
+.back-btn {
+  margin-top: auto;
+  text-decoration: none;
+  color: var(--cyan);
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Main Area */
+.main {
+  padding: 28px 32px 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.page-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.page-head h1 {
+  font-size: 1.75rem;
+}
+
+.page-head p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.badge {
+  background: rgba(52, 211, 153, 0.15);
+  color: var(--green);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.card h2 {
+  font-size: 1.15rem;
+  margin-bottom: 14px;
+}
+
+/* KPI Grid */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.kpi span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.kpi strong {
+  display: block;
+  font-size: 1.75rem;
+  margin: 6px 0;
+}
+
+.kpi small {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.kpi small.up {
+  color: var(--green);
+}
+
+/* Two-column middle row */
+.two-col {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 20px;
+}
+
+/* Pure CSS Horizontal Bar Chart using custom property --w */
+.bar-group + .bar-group {
+  margin-top: 16px;
+}
+
+.bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  margin-bottom: 6px;
+}
+
+.bar-track {
+  height: 11px;
+  background: var(--bg);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  width: var(--w);
+  border-radius: 999px;
+}
+
+.fill-blue { background: var(--blue); }
+.fill-cyan { background: var(--cyan); }
+.fill-green { background: var(--green); }
+.fill-amber { background: var(--amber); }
+
+/* Interactive pure CSS task list */
+.hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.92rem;
+}
+
+.task input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--green);
+}
+
+.task input:checked + span {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+/* Expenses Table */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 520px;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.92rem;
+}
+
+thead th {
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tag {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.tag.blue { background: rgba(59, 130, 246, 0.18); color: #93c5fd; }
+.tag.cyan { background: rgba(34, 211, 238, 0.18); color: #67e8f9; }
+.tag.green { background: rgba(52, 211, 153, 0.18); color: #6ee7b7; }
+.tag.amber { background: rgba(251, 191, 36, 0.18); color: #fde68a; }
+
+/* Responsive adjustments */
+@media (max-width: 960px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    gap: 14px;
+  }
+  .side-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .back-btn {
+    margin-top: 0;
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .main {
+    padding: 20px 16px 32px;
+  }
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}
