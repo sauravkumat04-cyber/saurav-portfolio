@@ -25,7 +25,7 @@
 > **Format & Constraints:**
 > - **Tech stack:** Pure **HTML5 and CSS3 only** (no JavaScript, no frameworks, no build tools, no external dependencies that break offline).
 > - **Code quality:** Simple, readable, beginner-friendly structure with **clear comments** on every section and key CSS rule so I can understand and explain the code easily.
-> - **Visual design:** Dark & modern theme (deep navy/slate background `#0b1120` / `#111827`) with **Blue/Cyan** accents (`#38bdf8` / `#0ea5e9`), clean single-page scroll layout, styled `SK` initials avatar circle, pill/badge skill tags, subtle hover lifts, and gentle CSS fade-in animations.
+> - **Visual design:** **Apple.com/in-inspired** minimalist showcase design (`#ffffff`, `#f5f5f7`, `#000000`, `#0071e3`), SF Pro system font stack with tight negative tracking, translucent frosted glass 46px sticky nav bar, clean alternating full-bleed bands, Bento cards, and Apple-style promo project tiles.
 > - **Responsiveness:** Fully responsive across desktop (`1440px`), tablet (`768px`), and mobile (`390px`) using Flexbox, CSS Grid, and `@media` queries. Simple wrapping top navigation bar.
 > - **Deliverables:** Complete `saurav-portfolio/` project ready for **GitHub Pages** (`.nojekyll`, `README.md`, `index.html`, `style.css`, 3 live mini-projects, `assets/resume.pdf`), verified responsive screenshots, **SDLC documentation**, a **5-minute English presentation script**, and a **full `.pptx` slide deck**.
 

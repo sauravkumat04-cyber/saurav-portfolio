@@ -29,7 +29,7 @@
 > 6. Maintenance & Future Scope."
 
 ### Slide 6 — Phases 1 & 2: Requirements & Design *(1:35 – 2:00)*
-> "In Phase 1, I finalized my target audience — recruiters and interviewers — along with my skills, education, and required sections. In Phase 2, I designed a clean **Dark Navy and Cyan** color palette using CSS variables for high readability and modern appeal. I also planned three responsive breakpoints: desktop above 900 pixels, tablet up to 900 pixels, and mobile below 600 pixels, plus a neat folder structure with a separate `projects/` folder."
+> "In Phase 1, I finalized my target audience — recruiters and interviewers — along with my skills, education, and required sections. In Phase 2, I designed a minimalist **Apple.com/in-inspired** design system using soft studio gray (`#f5f5f7`), crisp white (`#ffffff`), dramatic black (`#000000`), and Apple blue (`#0071e3`) with tight-tracked SF Pro system typography and a frosted glass top bar. I also planned three responsive breakpoints: desktop above 960 pixels, tablet up to 960 pixels, and mobile below 640 pixels, plus a neat folder structure with a separate `projects/` folder."
 
 ### Slide 7 — Phase 3: Features & Portfolio Sections *(2:00 – 2:20)*
 > "In Phase 3, I developed **seven core sections**: a sticky navigation bar, Hero banner with my styled `SK` initials avatar, About & Education, grouped Skills pills, three live Project cards, editable Certifications & Achievements, and a Contact section with both direct links and a pure-HTML `mailto:` form. Everything works with zero JavaScript."
