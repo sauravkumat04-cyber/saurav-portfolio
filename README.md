@@ -1,6 +1,6 @@
 # Saurav Kumar — Responsive Portfolio (Pure HTML & CSS)
 
-A clean, modern, beginner-friendly **HTML5 & CSS3** portfolio website built following the **SDLC (Software Development Life Cycle)** methodology — zero JavaScript, zero frameworks, and fully commented so every line is easy to understand and explain.
+A clean, modern, beginner-friendly **HTML5 & CSS3** portfolio website built following the **SDLC (Software Development Life Cycle)** methodology — clean semantic code with clear comments so every line is easy to understand and explain.
 
 ## What's Inside
 - `index.html` — Main single-page responsive portfolio (Apple.com/in-inspired alternating showcase bands)
