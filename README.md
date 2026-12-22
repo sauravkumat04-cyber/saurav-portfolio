@@ -21,8 +21,10 @@ Search for `EDIT HERE` in `index.html` and update:
 5. **Resume:** Overwrite `assets/resume.pdf` with your actual PDF resume.
 6. **Photo (optional):** Save your photo as `assets/profile.jpg` and swap the `<span class="avatar-initials">SK</span>` line with `<img src="./assets/profile.jpg" alt="Saurav Kumar" class="avatar-img">`.
 
-## Live URL (GitHub Pages)
-`https://sauravkumat04-cyber.github.io/saurav-portfolio/`
+## Live URLs
+- **Primary (Netlify — Canonical SEO URL):** `https://sauravkumar-portfolio-c27c.netlify.app/`
+- **Mirror (GitHub Pages):** `https://sauravkumat04-cyber.github.io/saurav-portfolio/`
+- **SEO Guide:** See `SEO_GUIDE.md` for the 3-step Google Search Console submission checklist.
 
 ## Local Preview
 Simply double-click `index.html` in any browser — no server or build step required!

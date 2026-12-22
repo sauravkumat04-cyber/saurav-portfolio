@@ -1,0 +1,21 @@
+{
+  "name": "Saurav Kumar — Web Developer Portfolio",
+  "short_name": "Saurav.dev",
+  "description": "Portfolio of Saurav Kumar, Aspiring Web Developer & B.Tech CSE student at PIET Jaipur, Rajasthan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#f5f5f7",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "./assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1067,3 +1067,96 @@ textarea:focus-visible {
     transition: none;
   }
 }
+
+/* ---------------------------------------------------------------------
+   13. 4TH PROJECT TILE (MERN LMS), FAQ ACCORDION & CONTACT CONTRAST
+   --------------------------------------------------------------------- */
+.promo-mern {
+  margin-top: 20px;
+  margin-bottom: 0;
+  background: linear-gradient(135deg, #0b0d14 0%, #161b2e 100%);
+  color: #f5f5f7;
+}
+
+.promo-mern .promo-sub {
+  color: var(--ink-dark-muted);
+}
+
+.mini-mern {
+  background: radial-gradient(circle at top right, rgba(41, 151, 255, 0.28), transparent 58%),
+              #1d2236;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 26px 24px;
+}
+
+.mini-mern > strong {
+  display: block;
+  font-size: 1.32rem;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+}
+
+.mini-mern-sub {
+  font-size: 0.84rem;
+  color: var(--ink-dark-muted);
+  margin-bottom: 18px;
+}
+
+/* Pure-HTML FAQ Accordion (<details>/<summary>) */
+.faq-wrap {
+  max-width: 820px;
+}
+
+.faq-list {
+  border-top: 1px solid var(--hairline);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 22px 4px;
+  font-size: 1.12rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-size: 1.45rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+  color: var(--blue);
+}
+
+.faq-item p {
+  padding: 0 4px 22px;
+  color: var(--ink-muted);
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+/* White cards when Contact sits on the light studio band */
+.contact-tile-white,
+.apple-form-white {
+  background-color: var(--bg-white);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}

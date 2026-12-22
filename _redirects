@@ -1,0 +1,6 @@
+# Friendly URL shortcuts
+/home    /    301
+/resume  /assets/resume.pdf  302
+
+# Custom Apple-style 404 page for missing URLs
+/*  /404.html  404
